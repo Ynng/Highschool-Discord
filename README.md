@@ -1,3 +1,5 @@
+
+
 # Highschool-Discord
 
 Highly customizable and specific discord bot for managing the discord server I made for my high school. Designed to be self-hosted and used for one server only.
@@ -10,12 +12,12 @@ Highly customizable and specific discord bot for managing the discord server I m
 
 ## Highlight Feature
 * Creates/gives course role (@ENG1D1).
-* Creates/givess role to grade text channels (#grade 9).
-* Creates/givess role to department text channels (#junior-english).
+* Creates/gives role to grade text channels (#grade 9).
+* Creates/gives role to department text channels (#junior-english).
 * Creates course text channels (#ENG1D1) When more than {x} students of the course joins the server.
 * Manages permissions automatically, create roles and channels only when needed.
 * User feedback. Specific and user friendly error messages
-* `forceusername` command. To link a nickname to a uid, bot will automatically set permission and nickename, resistant to re-joining.
+* `forceusername` command. To link a nickname to a uid, bot will automatically set permission and nickname, resistant to re-joining.
 
 ## Contributors
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
